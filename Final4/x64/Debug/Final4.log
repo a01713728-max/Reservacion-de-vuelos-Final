@@ -1,0 +1,12 @@
+﻿  Admin.cpp
+  AdministradorDeSesion.cpp
+  Cliente.cpp
+C:\Users\lowly\Downloads\Final5\Final4\Cliente.cpp(68,20): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  Menu.cpp
+  Reservacion.cpp
+  Sistema de Reserva de Boletos de Avion.cpp
+  Tarjeta.cpp
+  Usuario.cpp
+  Vuelo.cpp
+  Generating Code...
+  Final4.vcxproj -> C:\Users\lowly\Downloads\Final5\x64\Debug\Final4.exe
